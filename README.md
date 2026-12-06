@@ -23,7 +23,7 @@ struct Tural {
     let role       = "iOS Developer & Sr. Software Engineer"
     let location   = "Istanbul, Türkiye"
     let building   = ["iOS apps", "Flutter apps", "NestJS + Prisma backends"]
-    let openSource = "100+ merged PRs into 16 projects I don't own"
+    let openSource = "Fixing bugs in the libraries I use every day"
     let motto      = "Every fix ships with a regression test."
 }
 ```
@@ -62,19 +62,6 @@ In the last 12 months I've had **100+ pull requests merged** into projects maint
 | [mikro-orm](https://github.com/mikro-orm/mikro-orm) · [drift](https://github.com/simolus3/drift) · [Leaflet](https://github.com/Leaflet/Leaflet) · [react-hook-form](https://github.com/react-hook-form/react-hook-form) · [zenstack](https://github.com/zenstackhq/zenstack) | and more | **6+** |
 
 [**→ See all merged PRs**](https://github.com/search?q=is%3Apr+author%3Aturalbabayev+is%3Amerged+-user%3Aturalbabayev&type=pullrequests)
-
-</div>
-
-## 📱 Featured projects
-
-<div align="center">
-
-| Project | Stack | What it does |
-|---|---|---|
-| [**Melodify**](https://github.com/turalbabayev/Melodify) | Swift | AI music generator app |
-| [**E-CommerceApp**](https://github.com/turalbabayev/E-CommerceApp) | Swift | E-commerce app (Innova & BTK Akademi graduation project) |
-| [**Kultura**](https://github.com/turalbabayev/Kultura) | Swift | iOS app |
-| [**LampUISwiftUI**](https://github.com/turalbabayev/LampUISwiftUI) | SwiftUI | Animated lamp UI in SwiftUI |
 
 </div>
 
